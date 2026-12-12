@@ -1,0 +1,99 @@
+/*
+ * layout.css
+ * Page-specific layout rules for Lab 05
+ * Author: 106390888@student.swin.edu.au
+ */
+
+aside:hover {
+  display: block;
+}
+
+.menu {
+  display: inline-block;
+}
+
+header {
+  background-color: lightgray;
+  border: 1px solid darkgray;
+  margin: 0.5em;
+  padding: 0.5em;
+  text-align: center;
+}
+
+aside {
+  background-image: url("images/fade.jpg");
+  background-repeat: repeat-x;
+  border: 3px solid purple;
+  border-radius: 0.75em;
+  box-shadow: 10px 10px 5px #aaa;
+  float: right;
+  margin: 1em;
+  padding: 1em;
+  width: 30%;
+}
+
+#lists {
+  float: left;
+}
+
+#tables {
+  float: right;
+}
+
+table {
+  margin: auto;
+}
+
+#hyperlinks {
+  clear: both;
+  float: left;
+}
+
+#images {
+  float: right;
+}
+
+figure {
+  border: 2px solid #ccc;
+}
+
+#lists,
+#tables,
+#hyperlinks,
+#images {
+  text-align: center;
+  width: 50%;
+}
+
+ol,
+ul,
+dl {
+  text-align: left;
+}
+
+article {
+  min-width: 30em;
+}
+
+footer {
+  border-top: 4px double #aaa;
+  clear: both;
+}
+
+footer p {
+  display: inline-block;
+  width: 33%;
+}
+
+footer p:first-child {
+  float: left;
+}
+
+footer p:nth-child(2) {
+  text-align: center;
+}
+
+footer p:last-child {
+  float: right;
+  text-align: right;
+}

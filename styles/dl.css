@@ -1,0 +1,24 @@
+/* Styling for the definition list. */
+
+dl {
+  border: 3px double #ccc;
+  padding: 0.5em;
+}
+
+dt {
+  clear: left;
+  color: green;
+  float: left;
+  font-weight: bold;
+  text-align: right;
+  width: 40%;
+}
+
+dt::after {
+  content: " :";
+}
+
+dd {
+  margin-left: 42%;
+  width: 55%;
+}
